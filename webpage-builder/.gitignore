@@ -1,6 +1,0 @@
-node_modules/
-.next/
-.next-*/
-/storage/
-.env*
-!.env.example
